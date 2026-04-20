@@ -15,7 +15,6 @@ This project is a basic web application that provides user login and registratio
 - `register.php` — Registration form and logic
 - `script.js` — Client-side validation and interactivity
 - `style.css` — Styles for the forms and layout
-- `images/` — Folder for images (e.g., logos, backgrounds)
 
 ## How to Use
 
